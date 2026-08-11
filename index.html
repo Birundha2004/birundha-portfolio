@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Birundha I — AI & Automation Developer Portfolio">
+  <title>Birundha I | AI & Automation Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav">
+    <a class="brand" href="#home">BI<span>.</span></a>
+    <button class="menu" aria-label="Open menu">☰</button>
+    <nav>
+      <a href="#work">Work</a>
+      <a href="#skills">Skills</a>
+      <a href="#about">About</a>
+      <a class="nav-cta" href="#contact">Let's work</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow">AI & AUTOMATION DEVELOPER</div>
+        <h1>I build AI systems that <em>automate real work.</em></h1>
+        <p class="hero-text">
+          I develop AI agents, CRM automations, LLM workflows and business applications
+          using Python, Hermes Agent, Zoho CRM, WhatsApp Business API, n8n, Odoo and RAG.
+        </p>
+        <div class="hero-actions">
+          <a class="button primary" href="#work">View my work <span>↗</span></a>
+          <a class="button secondary" href="#contact">Hire me</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="orb"></div>
+        <div class="code-card">
+          <div class="dots"><i></i><i></i><i></i></div>
+          <code>
+            <span class="muted">agent</span>.<span class="blue">automate</span>({<br>
+            &nbsp;&nbsp;leads: <span class="green">"analyze"</span>,<br>
+            &nbsp;&nbsp;emails: <span class="green">"generate"</span>,<br>
+            &nbsp;&nbsp;crm: <span class="green">"sync"</span>,<br>
+            &nbsp;&nbsp;knowledge: <span class="green">"RAG"</span><br>
+            });
+          </code>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats">
+      <div><strong>AI Agents</strong><span>Enterprise automation</span></div>
+      <div><strong>CRM + API</strong><span>Connected workflows</span></div>
+      <div><strong>RAG + LLM</strong><span>Knowledge systems</span></div>
+      <div><strong>Python</strong><span>Backend & automation</span></div>
+    </section>
+
+    <section id="work" class="section">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">SELECTED WORK</div>
+          <h2>Projects built to solve problems.</h2>
+        </div>
+        <p>From AI agents to mobile ERP integrations, these projects show how I turn technical tools into useful workflows.</p>
+      </div>
+
+      <div class="filters" role="tablist" aria-label="Project filters">
+      <button class="filter active" data-filter="all">All</button>
+      <button class="filter" data-filter="ai">AI & Agents</button>
+      <button class="filter" data-filter="automation">Automation</button>
+      <button class="filter" data-filter="app">Apps & ERP</button>
+    </div>
+    <div class="projects">
+        <article class="project featured" data-category="ai automation">
+          <div class="project-number">01</div>
+          <div class="project-content">
+            <span class="tag">AI AGENTS · CRM · AUTOMATION</span>
+            <h3>Enterprise AI Agent Platform</h3>
+            <p>AI assistant built with Hermes Agent to analyze CRM leads, generate sales responses, connect WhatsApp Business API and use an LLM-powered product knowledge base.</p>
+            <div class="stack"><span>Hermes</span><span>Zoho CRM</span><span>WhatsApp API</span><span>RAG</span><span>Docker</span></div>
+          </div>
+          <button class="case-btn" data-project="agent">View case study ↗</button><div class="project-visual ai-visual">
+            <div class="flow"><b>Lead</b><i>→</i><b>AI</b><i>→</i><b>CRM</b><i>→</i><b>Reply</b></div>
+          </div>
+        </article>
+
+        <article class="project" data-category="app">
+          <div class="project-number">02</div>
+          <div class="project-content">
+            <span class="tag">ANDROID · ODOO · GPS</span>
+            <h3>GeoAttendance</h3>
+            <p>Mobile attendance application integrated with Odoo ERP, using GPS geofencing for secure employee check-in/check-out and REST APIs for attendance and leave data.</p>
+            <div class="stack"><span>Android</span><span>Odoo</span><span>REST API</span><span>Geofencing</span></div>
+          </div>
+          <button class="case-btn" data-project="geo">View case study ↗</button><div class="project-visual phone-visual"><div class="phone"><div class="phone-top"></div><strong>Attendance</strong><small>My Attendance Summary</small><div class="bars"><i></i><i></i><i></i></div></div></div>
+        </article>
+
+        <article class="project" data-category="automation">
+          <div class="project-number">03</div>
+          <div class="project-content">
+            <span class="tag">N8N · LLM · CONTENT</span>
+            <h3>AI News Content Automation</h3>
+            <p>Automated RSS feeds into publish-ready articles with an LLM and added a Telegram approval workflow for human validation before publishing.</p>
+            <div class="stack"><span>n8n</span><span>RSS</span><span>LLM</span><span>Telegram</span></div>
+          </div>
+          <button class="case-btn" data-project="news">View case study ↗</button><div class="project-visual pipeline"><div>RSS</div><span>→</span><div>LLM</div><span>→</span><div>Approve</div></div>
+        </article>
+
+        <article class="project" data-category="ai">
+          <div class="project-number">04</div>
+          <div class="project-content">
+            <span class="tag">COMPUTER VISION · FLASK</span>
+            <h3>Sign Language Recognition</h3>
+            <p>Real-time sign language recognition web application using TensorFlow and OpenCV with Flask APIs and text-to-speech output for accessibility.</p>
+            <div class="stack"><span>Python</span><span>TensorFlow</span><span>OpenCV</span><span>Flask</span></div>
+          </div>
+          <button class="case-btn" data-project="vision">View case study ↗</button><div class="project-visual vision-visual"><div class="scan"></div><span>GESTURE → TEXT → SPEECH</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills" class="skills-section">
+      <div class="section-head">
+        <div><div class="eyebrow">TOOLKIT</div><h2>What I work with.</h2></div>
+      </div>
+      <div class="skill-grid">
+        <div><h3>AI & LLM</h3><p>AI Agents · LLMs · Prompt Engineering · RAG · Machine Learning · Computer Vision</p></div>
+        <div><h3>Automation</h3><p>Hermes Agent · n8n · Zoho CRM · WhatsApp Business API · REST APIs</p></div>
+        <div><h3>Development</h3><p>Python · SQL · Flask · TensorFlow · OpenCV · Android</p></div>
+        <div><h3>Infrastructure</h3><p>Docker · Linux · Git · OpenRouter · Ollama · Odoo</p></div>
+      </div>
+    </section>
+
+    <section id="about" class="about">
+      <div class="about-label"><div class="eyebrow">ABOUT ME</div></div>
+      <div>
+        <h2>Technical enough to build it. Practical enough to automate it.</h2>
+        <p>
+          I'm a B.Tech graduate in Artificial Intelligence and Data Science with hands-on experience
+          building AI agents, automation workflows, backend systems and AI-powered applications.
+        </p>
+        <p>
+          My recent work focuses on connecting LLMs with business systems such as CRM, messaging platforms
+          and knowledge bases — turning repetitive processes into automated workflows.
+        </p>
+        <div class="education"><strong>B.Tech — Artificial Intelligence & Data Science</strong><span>S.A. Engineering College · CGPA 8.25</span></div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <div class="eyebrow">HAVE A PROJECT?</div>
+      <h2>Let's build an automation that saves you time.</h2>
+      <p>Tell me what you're trying to automate. I can help with AI agents, CRM workflows, LLM integrations, Python automation, n8n, Odoo and API integrations.</p>
+      <div class="contact-grid">
+        <a class="contact-card" href="mailto:birundhabhuvana1312@gmail.com">
+          <span class="contact-icon">✉</span>
+          <small>EMAIL</small>
+          <strong>birundhabhuvana1312@gmail.com</strong>
+          <span>Send me a message ↗</span>
+        </a>
+        <a class="contact-card" href="tel:+918667823597">
+          <span class="contact-icon">☎</span>
+          <small>PHONE</small>
+          <strong>+91 8667823597</strong>
+          <span>Call me ↗</span>
+        </a>
+        <a class="contact-card" href="https://www.linkedin.com/in/birundha-i/" target="_blank" rel="noopener">
+          <span class="contact-icon">in</span>
+          <small>LINKEDIN</small>
+          <strong>Connect with me</strong>
+          <span>Open LinkedIn ↗</span>
+        </a>
+      </div>
+      <div class="contact-links">
+        <a href="https://github.com/Birundha2004" target="_blank" rel="noopener">GitHub ↗</a>
+        <a href="mailto:birundhabhuvana1312@gmail.com?subject=Project%20Inquiry">Email me ↗</a>
+        <button class="copy-email" type="button">Copy email</button>
+      </div>
+    </section>
+  </main>
+
+
+  <div class="modal" id="caseModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close="true"></div>
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" aria-label="Close case study">×</button>
+      <div class="eyebrow" id="modalEyebrow">CASE STUDY</div>
+      <h2 id="modalTitle"></h2>
+      <p id="modalText"></p>
+      <div class="modal-columns">
+        <div><small>MY ROLE</small><strong id="modalRole"></strong></div>
+        <div><small>TOOLS</small><strong id="modalTools"></strong></div>
+      </div>
+      <div class="modal-result"><small>WHAT I BUILT</small><p id="modalResult"></p></div>
+    </div>
+  </div>
+
+  <footer><span>© 2026 Birundha I</span><span>AI & Automation Developer</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
